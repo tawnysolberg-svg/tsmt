@@ -13,6 +13,10 @@ The letters changed to TSPN. Bold crimson red and cool metallic gray, no line th
 | `assets/logos/tspn-tagline-v2-red-t-gray-spn.png` | v2 red T and gray S, P, N on white with TAWNY SOLBERG'S PREMIER NETWORK underneath in dark gray. |
 | `assets/logos/tspn-tagline-v3-dark-studio.png` | v3 dark studio TSPN with TAWNY SOLBERG'S PREMIER NETWORK underneath in light gray. |
 | `assets/logos/tspn-bullet-prep-network.png` | TS bullet PN (small metallic gray bullet between TS and PN), red T and solid red top bar over gray S, P and N, with TOTAL SPORTS PREP NETWORK underneath, on pure white. |
+| `assets/logos/tspn-nation-in-bar-dark.png` | Dark-studio TSPN with TOTAL SPORTS PREP NATION in crisp white bold block letters inside the long red top bar of the T. No tagline underneath. |
+| `assets/logos/tspn-hot-pink-personal-network.png` | Super girly glossy hot-pink connected-T TSPN with sparkles on a deep plum glam backdrop, with TAWNY SOLBERG'S PERSONAL NETWORK in bold light pink-white underneath. |
+| `assets/logos/tspn-v2-gradient-flow.png` | Softened v2: T and top bar gradient from a dark charcoal offset shadow on the left into rich crimson, flowing into gunmetal gray at the right end; metallic gray SPN with deeper charcoal bevels. TOTAL SPORTS PREP NETWORK in white bold block letters inside the top bar. White background, no tagline underneath. |
+| `assets/logos/tspn-network-in-bar-white.png` | Original v2 red T and gray SPN on white, no dot, with TOTAL SPORTS PREP NETWORK in white bold block letters inside the red top bar. No tagline underneath. |
 
 The earlier TSMT mockups below are kept for reference only.
 
