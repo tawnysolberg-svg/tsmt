@@ -1,0 +1,81 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@page { size: Letter; margin: 0.65in; }
+* { box-sizing: border-box; }
+html, body { margin:0; padding:0; background:#fff; color:#1b2430; font-family: "Inter", "Roboto", "Liberation Sans", Arial, sans-serif; }
+.banner { background:#0a1628; border-radius:6px; text-align:center; border-bottom:4px solid #1f5fbf; }
+.banner img { display:block; margin:0 auto; }
+.card { border:1.2px solid #c3ccd8; border-radius:5px; overflow:hidden;  }
+.card h2 { margin:0; background:#1f3b63; color:#fff; font-weight:700; letter-spacing:0.2px; }
+.card .body { }
+ul { margin:0; padding-left:1.1em; }
+li { }
+
+body { font-size:10.5pt; line-height:1.2; }
+.banner { padding:8px 0 6px; }
+.banner img { height:0.75in; }
+h1 { white-space:nowrap; font-size:16pt; color:#0f2440; margin:6px 0 1px; text-align:center; line-height:1.15; }
+.sub { text-align:center; font-size:10.5pt; color:#4a5566; margin:0 0 7px; }
+.grid { display:grid; grid-template-columns: 1fr 1fr; gap:5px; }
+.card h2 { font-size:11.5pt; padding:4px 9px; }
+.card .body { padding:4px 9px 4px; }
+.full { grid-column: 1 / -1; }
+li { margin-bottom:1px; }
+table { width:100%; border-collapse:collapse; font-size:10.5pt; }
+td { vertical-align:top; padding:1.5px 5px; border-bottom:1px solid #e1e6ec; }
+td.n { font-weight:700; color:#1f3b63; width:0.3in; }
+tr:last-child td { border-bottom:none; }
+.tl { display:grid; grid-template-columns: 1fr; gap:3px; } .tl div b { display:inline; margin-right:5px; }
+.tl div { background:#eef2f7; border-left:3px solid #1f5fbf; padding:3px 6px; font-size:10pt; white-space:nowrap; }
+.tl b { display:block; color:#0f2440; }
+.money { background:#f1f4f8; padding:3px 6px; margin-top:3px; border-radius:3px; }
+.foot { margin-top:5px; text-align:center; font-size:10pt; color:#4a5566; border-top:1.5px solid #1f3b63; padding-top:4px; }
+</style></head><body>
+<div class="banner"><img src="../docs/tsmt-logo-header-crop.png"></div>
+<h1>TSMT (Total Sports Montana) — Internal Strategy &amp; Execution Brief</h1>
+<p class="sub">Backend version · Prepared Dec 20, 2026 · Internal use only</p>
+<div class="grid">
+  <div class="card"><h2>1 · Concept &amp; Edge</h2><div class="body"><ul>
+    <li><b>Free-first</b> Montana high school sports landing page: Class <b>AA, A, B, C</b> — girls and boys.</li>
+    <li>Sortable by <b>sport</b> and <b>class</b>.</li>
+    <li>Schedules (easy to pull) + <b>scores within 30 minutes</b> of the final buzzer.</li>
+    <li><b>Box scores, including assists</b> — the stat nobody posts today.</li>
+    <li>Click-through links to local coverage (a traffic source for them, not a rival).</li>
+  </ul></div></div>
+
+  <div class="card"><h2>2 · Data Strategy (Fastest Legal Path)</h2><div class="body">
+    <div>No public Montana score API exists: NFHS Network is video-only, MaxPreps has no official MHSA deal, and Trackwrestling bans scraping.</div>
+    <div style="margin-top:3px"><b>MVP stack:</b></div><ul>
+    <li><b>ScoreStream</b> free embed widget (<span style="white-space:nowrap">partner@scorestream.com</span>).</li>
+    <li><b>Trackwrestling Media Contacts</b> automatic result emails, via MHSA.</li>
+    <li><b>TSMT 30-minute loop:</b> scorekeepers/team parents text or email a scorebook photo at the buzzer; recruit via Billings ADs &amp; MIAAA.</li>
+  </ul></div></div>
+
+  <div class="card full"><h2>3 · Monetization Model (Where the Real Profit Lives)</h2><div class="body"><ul>
+    <li><b>Local title sponsors</b> — $500–$2,500/month per class or tournament.</li>
+    <li><b>High-margin funnel</b> to <b>Love It Designs</b> 3" photo buttons (3 for $20, 8 for $40) and <b>Anytime Prints</b> bulk team gear.</li>
+    <li><b>Shopify POD drop-ship only</b> for licensed one-off small-town orders, with a 10–15% school/booster revenue share.</li>
+  </ul>
+  <div class="money">After 15% school share: Gildan hoodie nets <b>~$11.85</b> at $50 · Bella+Canvas tee nets <b>~$7.41</b> at $28 · <b>Skip free-ship hats</b> (they lose money).</div>
+  </div></div>
+
+  <div class="card full"><h2>4 · Priority Outreach Order &amp; Key Contacts</h2><div class="body"><table>
+    <tr><td class="n">#1</td><td><b>Mark Sulser</b> — Billings Public Schools AD &amp; <b>State Wrestling Meet Director</b> · 406-281-5570 · sulserm@billingsschools.org · <i>warm Sulser family intro</i></td></tr>
+    <tr><td class="n">#2</td><td><b>Scott Wilson</b> — MHSA Associate Director, Wrestling Liaison · 406-442-6010<br><b>Ryan Richards</b> — MHSA Corporate Sponsorships · 406-202-6792</td></tr>
+    <tr><td class="n">#3</td><td><b>Lindsay Rossmiller</b> — 406 MT Sports Statewide Director · 401 N Broadway, Billings (3 blocks from the shop)</td></tr>
+    <tr><td class="n">+</td><td><b>Pilot ADs:</b> Charlie Johnson (West, 406-281-5616) · Pete Senger (Senior, 406-281-5422) · Toby Hill (Skyview) · MIAAA class directors</td></tr>
+  </table></div></div>
+
+  <div class="card"><h2>5 · 8-Week Launch Timeline</h2><div class="body"><div class="tl">
+    <div><b>Wk 1–2</b> ScoreStream + MHSA/Sulser calls</div>
+    <div><b>Wk 2–5</b> Recruit reporters + 3–5 rev-shares</div>
+    <div><b>Feb 12–13, 2027</b> Divisionals — soft launch</div>
+    <div><b>Feb 18–20, 2027</b> State Wrestling, MetraPark</div>
+  </div></div></div>
+
+  <div class="card"><h2>6 · Open Questions</h2><div class="body"><ul>
+    <li>School logo licensing vs. college-derived marks (e.g., Spartans, Bulldogs) — use school name/colors if derived?</li>
+    <li>Will MHSA approve TSMT for Trackwrestling Media Contacts results emails?</li>
+    <li>Which 3–5 schools and local sponsors pilot first?</li>
+  </ul></div></div>
+</div>
+</body></html>
