@@ -2,6 +2,18 @@
 
 Brand assets for **TSMT (Total Sports Montana)**, a free Montana high school sports tracker.
 
+## Red logo variations (current direction)
+
+After reviewing the blue mockups, the direction changed to **red, with no line through the letters**. These versions use bold crimson-red, silver/white, and black/charcoal, and the TSMT letters are solid with no stripe.
+
+| File | Description |
+|---|---|
+| `assets/logos/tsmt-red-v1-solid-dark.png` | Solid bright crimson-red 3D beveled TSMT on a dark charcoal background, with TOTAL SPORTS MONTANA in white below. |
+| `assets/logos/tsmt-red-v2-white-bg.png` | Crimson-red 3D beveled TSMT with a dark outline and drop shadow, with TOTAL SPORTS MONTANA in black below, on pure white. Good for home-printed flyers and merch. |
+| `assets/logos/tsmt-red-v3-badge.png` | White and silver 3D beveled TSMT inside a crimson-red rounded block badge, with TOTAL SPORTS MONTANA below, on white. |
+
+The earlier blue mockups below are kept for reference only.
+
 ## Brand palette
 
 Blue, grays, and blacks only. No red, orange, or warm colors.
