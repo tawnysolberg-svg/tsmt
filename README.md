@@ -1,5 +1,17 @@
 # TSMT — Total Sports Montana
 
+## Connected-top-bar red and gray logo variations (latest direction)
+
+The latest direction: bold crimson red and cool metallic gray, no line through the middle of the letters, and the first T and last T joined by one continuous solid straight red bar across the very top, above the S and M.
+
+| File | Description |
+|---|---|
+| `assets/logos/tsmt-espn-red-gray-v1-dark.png` | Crimson-red TSMT with the connected red top bar and metallic gray bevel, on dark slate gray, with TOTAL SPORTS MONTANA in silver-white below. |
+| `assets/logos/tsmt-espn-red-gray-v2-white.png` | Crimson-red TSMT with the connected red top bar and cool gray bevel and shadow, on pure white, with TOTAL SPORTS MONTANA in dark gray below. |
+| `assets/logos/tsmt-espn-red-gray-v3-gray-letters.png` | Crimson-red first T, top bar and last T forming a red frame, with metallic gray S and M underneath, on white, with TOTAL SPORTS MONTANA below. |
+
+The earlier red and blue mockups below are kept for reference only.
+
 Brand assets for **TSMT (Total Sports Montana)**, a free Montana high school sports tracker.
 
 ## Red logo variations (current direction)
