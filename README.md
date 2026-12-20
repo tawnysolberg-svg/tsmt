@@ -1,0 +1,52 @@
+# TSMT — Total Sports Montana
+
+Brand assets for **TSMT (Total Sports Montana)**, a free Montana high school sports tracker.
+
+## Brand palette
+
+Blue, grays, and blacks only. No red, orange, or warm colors.
+
+| Role | Color |
+|---|---|
+| Primary blue | Royal / electric blue |
+| Stripe / highlight | Brushed silver / chrome, or electric blue on dark letters |
+| Dark tones | Charcoal, gunmetal gray, black |
+| Backgrounds | Dark charcoal to black broadcast backdrops |
+
+## Style
+
+- Bold, forward-slanted uppercase **TSMT** wordmark in the classic broadcast sports style.
+- 3D metallic beveled lettering with crisp specular highlights and a deep drop shadow.
+- A horizontal stripe starts at the first **T** and runs continuously through all four letters in a contrasting color.
+
+## Logo variations
+
+All mockups are 1280 x 720 PNG in `assets/logos/`.
+
+| File | Description |
+|---|---|
+| `tsmt-logo-v1-royal-blue-silver-stripe.png` | Royal blue beveled letters with a brushed-silver stripe, on dark charcoal. |
+| `tsmt-logo-v2-gunmetal-electric-blue-stripe.png` | Gunmetal gray beveled letters with a glowing electric-blue stripe, on black. |
+| `tsmt-logo-v3-studio-slate.png` | Royal blue and charcoal two-tone beveled letters with a silver-blue stripe, on a dark slate studio set with blue light streaks. |
+| `tsmt-logo-v4-total-sports-montana-subbar.png` | Royal blue letters with a silver stripe, plus a sub-bar reading **TOTAL SPORTS MONTANA**. |
+
+## Jingle
+
+Rhythm: **"da da da dun, da da da dun"**. Eight hits in total: three quick "da" hits followed by a punchy "dun", a brief breath, then three quick "da" hits and a final "dun" that resolves big and triumphant with a short reverb tail.
+
+Both versions are 44.1 kHz stereo, about 3.1 seconds, peak normalized to -1 dBFS, in `assets/audio/`:
+
+| File | Description |
+|---|---|
+| `tsmt-jingle-classic-brass.mp3` / `.wav` | Punchy classic broadcast brass stabs with timpani-style drum hits. |
+| `tsmt-jingle-modern-synth.mp3` / `.wav` | Sleek modern synth-brass stabs with punchy sub-bass hits and a brighter shimmer on the final chord. |
+
+## Planned tracker
+
+A landing page for Montana high school sports with filters for:
+
+- Girls / boys
+- Sport
+- Class (AA, A, B, C)
+
+Results show schedules, final scores, and box scores (including assists), with links out to existing sources such as the Billings Gazette and Montana 406 Sports. A play-by-play field view is a nice-to-have.
