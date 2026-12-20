@@ -9,6 +9,10 @@ The letters changed to TSPN. Bold crimson red and cool metallic gray, no line th
 | `assets/logos/tspn-red-gray-v1-all-red-white.png` | All-red bold 3D beveled TSPN with metallic gray bevel and shadow and the solid red top bar, on pure white. |
 | `assets/logos/tspn-red-gray-v2-red-t-gray-spn.png` | Crimson-red T and top bar over metallic steel-gray 3D beveled S, P and N, on pure white. |
 | `assets/logos/tspn-red-gray-v3-dark-studio.png` | Crimson-red TSPN with silver-gray bevel and the continuous red top bar, on dark charcoal gray. |
+| `assets/logos/tspn-tagline-v1-all-red-white.png` | v1 all-red TSPN on white with TAWNY SOLBERG'S PREMIER NETWORK underneath in dark gray. |
+| `assets/logos/tspn-tagline-v2-red-t-gray-spn.png` | v2 red T and gray S, P, N on white with TAWNY SOLBERG'S PREMIER NETWORK underneath in dark gray. |
+| `assets/logos/tspn-tagline-v3-dark-studio.png` | v3 dark studio TSPN with TAWNY SOLBERG'S PREMIER NETWORK underneath in light gray. |
+| `assets/logos/tspn-bullet-prep-network.png` | TS bullet PN (small metallic gray bullet between TS and PN), red T and solid red top bar over gray S, P and N, with TOTAL SPORTS PREP NETWORK underneath, on pure white. |
 
 The earlier TSMT mockups below are kept for reference only.
 
