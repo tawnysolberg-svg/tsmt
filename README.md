@@ -1,5 +1,17 @@
 # TSMT — Total Sports Montana
 
+## TSPN logo variations (latest direction)
+
+The letters changed to TSPN. Bold crimson red and cool metallic gray, no line through the middle of the letters, and the top crossbar of the T extends as one continuous solid straight bar across the very top over the S, P and N to the right edge of the N.
+
+| File | Description |
+|---|---|
+| `assets/logos/tspn-red-gray-v1-all-red-white.png` | All-red bold 3D beveled TSPN with metallic gray bevel and shadow and the solid red top bar, on pure white. |
+| `assets/logos/tspn-red-gray-v2-red-t-gray-spn.png` | Crimson-red T and top bar over metallic steel-gray 3D beveled S, P and N, on pure white. |
+| `assets/logos/tspn-red-gray-v3-dark-studio.png` | Crimson-red TSPN with silver-gray bevel and the continuous red top bar, on dark charcoal gray. |
+
+The earlier TSMT mockups below are kept for reference only.
+
 ## Connected-top-bar red and gray logo variations (latest direction)
 
 The latest direction: bold crimson red and cool metallic gray, no line through the middle of the letters, and the first T and last T joined by one continuous solid straight red bar across the very top, above the S and M.
